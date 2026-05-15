@@ -14,6 +14,7 @@ import ProjectsModule from '@/modules/projects/ProjectsModule'
 import AIModule from '@/modules/ai/AIModule'
 import SettingsModule from '@/modules/settings/SettingsModule'
 import DocumentationModule from '@/modules/docs/DocumentationModule'
+import AppBuilder from '@/modules/builder/AppBuilder'
 
 export default function App() {
   return (
@@ -33,6 +34,7 @@ export default function App() {
           <Route path="/ai/*" element={<AIModule />} />
           <Route path="/settings/*" element={<SettingsModule />} />
           <Route path="/docs/*" element={<DocumentationModule />} />
+          <Route path="/builder/*" element={<AppBuilder />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </MainLayout>

@@ -13,6 +13,7 @@ import {
   UserCheck,
   Sparkles,
   Settings,
+  Wrench,
   ChevronLeft,
   ChevronRight,
   ChevronDown,
@@ -140,6 +141,13 @@ const NAV_ITEMS: NavItemConfig[] = [
     label: 'Configuración',
     path: '/settings',
     icon: Settings,
+  },
+  {
+    id: 'builder',
+    label: 'App Composer',
+    path: '/builder',
+    icon: Wrench,
+    badge: 'DEV',
   },
 ];
 
